@@ -301,7 +301,8 @@ export function startGame(canvas: HTMLCanvasElement, ev: GameEvents, gifts: stri
 
   /** Where the brass token lies on the felt when nobody holds it. */
   function restCoin() {
-    const x = L.cx + 0.3 * L.CW
+    // on phones, kept left of the family pill (the shared bottom-right column, 64 px from the right edge)
+    const x = Math.min(L.cx + 0.3 * L.CW, L.w < 700 ? L.w - 76 - 1.4 * L.U : Infinity)
     const y = Math.min(L.cy + L.CH / 2 + 2.3 * L.U, L.h - 64 - 1.6 * L.U)
     return { x, y }
   }
