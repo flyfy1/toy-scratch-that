@@ -3,7 +3,7 @@
 // Each toy's own name, which it needs at boot (<title>, GA, og), is name_<id> in its own strings.ts.
 import type { LiveId, Locale } from './i18n'
 
-type Panel = Record<`name_${LiveId}`, string> & { about: string; more_games: string; lab: string }
+type Panel = Record<`name_${LiveId}`, string> & { about: string; feedback: string; feedback_failed: string; more_games: string; lab: string }
 
 const en: Panel = {
   name_charge: "Charge Burst",
@@ -43,6 +43,8 @@ const en: Panel = {
   name_sneak: "Still Up?",
   name_pack: "It'll Fit",
   about: "How to play",
+  feedback: "Feedback",
+  feedback_failed: "Could not open. Try again",
   more_games: "More games · games.integ.life →",
   lab: "Lab: new experiments →",
 }
@@ -85,6 +87,8 @@ const zhCN: Panel = {
   name_sneak: "还不睡",
   name_pack: "塞得下",
   about: "玩法说明",
+  feedback: "反馈",
+  feedback_failed: "没打开，再试一次",
   more_games: "更多游戏 · games.integ.life →",
   lab: "实验室：新玩意儿 →",
 }
@@ -127,6 +131,8 @@ const es: Panel = {
   name_sneak: "¿Aún Despierto?",
   name_pack: "Sí Que Cabe",
   about: "Cómo jugar",
+  feedback: "Comentarios",
+  feedback_failed: "No se pudo abrir. Reintentar",
   more_games: "Más juegos · games.integ.life →",
   lab: "Lab: experimentos nuevos →",
 }
@@ -169,6 +175,8 @@ const fr: Panel = {
   name_sneak: "Pas Encore Couché ?",
   name_pack: "Ça Rentre",
   about: "Comment jouer",
+  feedback: "Donner un avis",
+  feedback_failed: "Ouverture impossible. Réessayer",
   more_games: "Plus de jeux · games.integ.life →",
   lab: "Labo : nouvelles expériences →",
 }
@@ -211,6 +219,8 @@ const ja: Panel = {
   name_sneak: "まだ起きてるの",
   name_pack: "まだ入る",
   about: "遊び方",
+  feedback: "フィードバック",
+  feedback_failed: "開けませんでした。もう一度",
   more_games: "その他のゲーム · games.integ.life →",
   lab: "ラボ：新しい実験 →",
 }
